@@ -1,0 +1,11 @@
+{
+  "transactions": [
+    {
+      "id": "1772211669545",
+      "amount": 500,
+      "description": "Test Swiggy",
+      "type": "expense",
+      "date": "2025-02-27"
+    }
+  ]
+}
